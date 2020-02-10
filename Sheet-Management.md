@@ -1,4 +1,6 @@
-# Sheet Management commands
+These commands allow you to manage your character or companion sheets.
+
+----
 ## !Import
 Usage: `!Import <Url>`
 
