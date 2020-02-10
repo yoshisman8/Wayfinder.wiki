@@ -1,18 +1,22 @@
-**[Home](https://github.com/yoshisman8/Wayfinder/wiki)**
+### Table of contents
+* [Home](https://github.com/yoshisman8/Wayfinder/wiki)
 
----
-**[Getting Started](https://github.com/yoshisman8/Wayfinder/wiki/Getting-Started)**
+**Guides**
+* [Getting Started](https://github.com/yoshisman8/Wayfinder/wiki/Getting-Started)
 
-**[Getting Started with pf2.tools]()**
+* [Getting Started with pf2.tools](https://github.com/yoshisman8/Wayfinder/wiki/Pf2-Guide)
 
----
-**[Sheet Management](https://github.com/yoshisman8/Wayfinder/wiki/Sheet-Management)**
+* [Creating Strikes](https://github.com/yoshisman8/Wayfinder/wiki/Creating-Strikes)
 
----
-**[Sheet Lookup](https://github.com/yoshisman8/Wayfinder/wiki/Sheet-Lookup)**
+* [Setting a Thumbnail Image](https://github.com/yoshisman8/Wayfinder/wiki/Setting-Your-Thumbnail-Image)
 
----
-**[Dice Rolling](https://github.com/yoshisman8/Wayfinder/wiki/dice)**
+**Commands**
+* [Sheet Management](https://github.com/yoshisman8/Wayfinder/wiki/Sheet-Management)
 
----
-**[SRD Lookup](https://github.com/yoshisman8/Wayfinder/wiki/srd)**
+* [Sheet Lookup](https://github.com/yoshisman8/Wayfinder/wiki/Sheet-Lookup)
+
+* [Dice Rolling](https://github.com/yoshisman8/Wayfinder/wiki/Dice-Rolling)
+
+* [SRD Lookup](https://github.com/yoshisman8/Wayfinder/wiki/SRD)
+
+* [Miscellaneous Commands](https://github.com/yoshisman8/Wayfinder/wiki/Misc-Commands)
