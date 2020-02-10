@@ -2,10 +2,10 @@
 
 [Getting Started](https://github.com/yoshisman8/Wayfinder/wiki/gettingstarted)
 
-Sheet Management
+[Sheet Management](https://github.com/yoshisman8/Wayfinder/wiki/sheetmgmt)
 
-Sheet Lookup
+[Sheet Lookup](https://github.com/yoshisman8/Wayfinder/wiki/sheetlook)
 
-Dice Rolling
+[Dice Rolling](https://github.com/yoshisman8/Wayfinder/wiki/dice)
 
-SRD Lookup
+[SRD Lookup](https://github.com/yoshisman8/Wayfinder/wiki/srd)
