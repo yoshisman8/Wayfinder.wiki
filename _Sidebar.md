@@ -6,10 +6,10 @@
 **[Getting Started with pf2.tools]()**
 
 ---
-**[Sheet Management](https://github.com/yoshisman8/Wayfinder/wiki/sheetmgmt)**
+**[Sheet Management](https://github.com/yoshisman8/Wayfinder/wiki/Sheet-Management)**
 
 ---
-**[Sheet Lookup](https://github.com/yoshisman8/Wayfinder/wiki/sheetlook)**
+**[Sheet Lookup](https://github.com/yoshisman8/Wayfinder/wiki/Sheet-Lookup)**
 
 ---
 **[Dice Rolling](https://github.com/yoshisman8/Wayfinder/wiki/dice)**
