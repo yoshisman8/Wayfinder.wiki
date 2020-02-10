@@ -1,11 +1,18 @@
 [Home](https://github.com/yoshisman8/Wayfinder/wiki)
 
+---
 [Getting Started](https://github.com/yoshisman8/Wayfinder/wiki/gettingstarted)
 
+[Getting Started with pf2.tools]()
+
+---
 [Sheet Management](https://github.com/yoshisman8/Wayfinder/wiki/sheetmgmt)
 
+---
 [Sheet Lookup](https://github.com/yoshisman8/Wayfinder/wiki/sheetlook)
 
+---
 [Dice Rolling](https://github.com/yoshisman8/Wayfinder/wiki/dice)
 
+---
 [SRD Lookup](https://github.com/yoshisman8/Wayfinder/wiki/srd)
