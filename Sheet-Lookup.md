@@ -1,4 +1,3 @@
-# Sheet Lookup commands
 These commands allow you to list or lookup certain things in your active character.
 
 If a command allows it, you can add `-c` at the end of your command to instead display or lookup data from your active character companion.
