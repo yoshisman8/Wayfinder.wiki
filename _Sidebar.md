@@ -10,6 +10,8 @@
 
 * [Setting a Thumbnail Image](https://github.com/yoshisman8/Wayfinder/wiki/Setting-Your-Thumbnail-Image)
 
+* [Setting your casting class](https://github.com/yoshisman8/Wayfinder/wiki/Setting-your-caster-class)
+
 **Commands**
 * [Sheet Management](https://github.com/yoshisman8/Wayfinder/wiki/Sheet-Management)
 
