@@ -13,6 +13,7 @@
 * [Setting your casting class](https://github.com/yoshisman8/Wayfinder/wiki/Setting-your-caster-class)
 
 * [Set up additional damage](https://github.com/yoshisman8/Wayfinder/wiki/Working-with-Toggleable-Additional-Damage)
+
 **Commands**
 * [Sheet Management](https://github.com/yoshisman8/Wayfinder/wiki/Sheet-Management)
 
