@@ -13,4 +13,5 @@ Your additional damage is done! You can add as many as you need for your attack 
 ![step4](https://media.discordapp.net/attachments/667406203554365462/764274812062662676/unknown.png)
 
 The bot will only roll extra damages that are toggled on:
+
 ![img](https://cdn.discordapp.com/attachments/667406203554365462/764274990756790302/unknown.png) ![img](https://cdn.discordapp.com/attachments/667406203554365462/764275113246851082/unknown.png)
