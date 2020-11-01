@@ -40,6 +40,15 @@ You must also specify the type of damage. The format is "Type_of_damage Expressi
 
 ![step3](https://media.discordapp.net/attachments/667406203554365462/735880446570922074/unknown.png)
 
+## Step 3.2 - The Attack toggle
+If your spell requires a spell attack, then there is one extra step that must be done. First, locate your spell on the Spells card and click the pencil icon to edit it.
+
+![step 3.2](https://media.discordapp.net/attachments/667406203554365462/772500889821904897/unknown.png)
+
+And then, on the emerging screen, tick the "Attack" checkbox to let the bot know that this spell requires a spell attack.
+
+![Step 3.2.2](https://media.discordapp.net/attachments/667406203554365462/772501290894622741/unknown.png)
+
 ### Using ability scores
 You can insert an ability score as part of the extra damage field by wrapping it in curly brackets. Example: "1d4 + {wisdom}" or "{charisma}"
 
